@@ -19,7 +19,7 @@ export default function Nav({ activeSection, showNav }: Props) {
   return (
     <>
       <nav
-        className={`${showNav && "opacity-100"} duration-500 opacity-0 md:top-4 bottom-4 md:bottom-auto left-1/2 z-2 fixed flex justify-center items-center gap-4 bg-dark-3/50 backdrop-blur-sm px-4 py-2 rounded-full ring-2 ring-white/5 w-fit -translate-x-1/2`}
+        className={`${showNav ? "" : "opacity-0 pointer-events-none"} duration-500 md:top-4 bottom-4 md:bottom-auto left-1/2 z-2 fixed flex justify-center items-center gap-4 bg-dark-3/50 backdrop-blur-sm px-4 py-2 rounded-full ring-2 ring-white/5 w-fit -translate-x-1/2`}
       >
         {navItems.map((item) => {
           const Icon = item.icon;
@@ -52,7 +52,7 @@ export default function Nav({ activeSection, showNav }: Props) {
       <Button
         as="a"
         href="#hero"
-        className={`${!showNav && "opacity-100"} duration-500 opacity-0 md:left-auto md:right-4 bottom-4 left-1/2 z-2 fixed flex justify-center items-center gap-4 bg-dark-3/50 backdrop-blur-sm px-4 py-2 rounded-full ring-2 ring-white/5 w-fit -translate-x-1/2 md:translate-x-0`}
+        className={`${showNav ? "translate-y-[150%] opacity-0 pointer-events-none" : ""} bottom-4 duration-500  md:left-auto md:right-4 left-1/2 z-2 fixed flex justify-center items-center gap-4 bg-dark-3/50 backdrop-blur-sm px-4 py-2 rounded-full ring-2 ring-white/5 w-fit -translate-x-1/2 md:translate-x-0`}
       >
         <ArrowUp />
       </Button>
