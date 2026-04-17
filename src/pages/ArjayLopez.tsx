@@ -274,9 +274,9 @@ export default function ArjayLopez() {
           <motion.div {...fadeLeft} viewport={{ once: true }}>
             <img
               src={Arjay}
-              className="grayscale group-hover:grayscale-0 rounded-2xl w-full object-cover object-top aspect-square duration-200"
+              className="md:grayscale group-hover:grayscale-0 rounded-2xl w-full object-cover object-top aspect-square duration-200"
             />
-            <div className="top-0 left-0 absolute bg-linear-to-t from-dark-3 to-transparent group-hover:opacity-0 rounded-xl w-full h-full duration-200"></div>
+            <div className="hidden md:block top-0 left-0 absolute bg-linear-to-t from-dark-3 to-transparent group-hover:opacity-0 rounded-xl w-full h-full duration-200"></div>
           </motion.div>
 
           <motion.div
