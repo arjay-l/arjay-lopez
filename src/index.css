@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme {
+  --font-grotesk: "Space Grotesk", san-serif;
+  --font-inter: "Inter", sans-serif;
+
+  --color-primary: #a4e6ff;
+  --color-primary-2: #00d1ff;
+
+  --color-secondary: #c0c1ff;
+
+  --color-tertiary: #68f5b8;
+  --color-tertiary-2: #003543;
+
+  --color-outline: #3c494e;
+
+  --color-dark: #0b1326;
+  --color-dark-2: #060e20;
+  --color-dark-3: #131b2e;
+  --color-dark-4: #171f33;
+  --color-dark-5: #2d3449;
+
+  --color-dark-2-overlay: 6, 14, 32;
+
+  --color-label: #dae2fd;
+  --color-label-2: #bbc9cf;
+
+  --color-html: #e34c26;
+  --color-css: #9653d9;
+  --color-js: #f7df1e;
+  --color-php: #8892be;
+  --color-laravel: #ff2d20;
+  --color-react: #61dbfb;
+  --color-firebase: #ff9100;
+}
+
+/* Hide number input spinners for Chrome, Safari, Edge */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Hide number input spinners for Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent; /* Make track (background) invisible */
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(100, 100, 100, 0.4); /* Visible thumb */
+  -radius: 4px;
+}
+
+/* Firefox */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(100, 100, 100, 0.4) transparent;
+}
+
+@layer components {
+  select.custom-select:hover {
+    background-color: #212121;
+    color: white; /* optional */
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0b1326;
+}
+
+body {
+  @apply text-label-2 font-inter;
+}
+
+.line-left {
+  @apply before:absolute before:top-1/2 before:left-0 before:-translate-x-[calc(100%+10px)] before:w-10 before:h-px before:bg-white/30;
+}
+
+.line-right {
+  @apply after:absolute after:top-1/2 after:right-0 after:translate-x-[calc(100%+10px)] after:w-10 after:h-px after:bg-white/30;
+}
+
+h1 {
+  @apply text-5xl font-bold md:text-7xl font-grotesk;
+}
+
+h2 {
+  @apply text-4xl font-bold font-grotesk;
+}
+
+h3 {
+  @apply text-3xl font-bold font-grotesk;
+}
