@@ -572,7 +572,7 @@ export default function ArjayLopez() {
           <motion.p {...fadeIn} className="line-right line-left relative font-light text-tertiary">
             arjay.lopez.ph@gmail.com
           </motion.p>
-          <motion.div {...fadeIn} py-6 className="py-6">
+          <motion.div {...fadeIn} className="py-6">
             <Button
               as="a"
               href="mailto:arjay.lopez.ph@gmail.com"

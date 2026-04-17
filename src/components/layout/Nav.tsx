@@ -1,4 +1,4 @@
-import { ArrowUp, BookUser, Code, Contact, Download, FolderCheck } from "lucide-react";
+import { ArrowUp, BookUser, Code, Contact, Download, FileUser, FolderCheck } from "lucide-react";
 import { Button } from "../ui/Button";
 
 import Resume from "../.././assets/resume.pdf";
@@ -44,7 +44,7 @@ export default function Nav({ activeSection, showNav }: Props) {
           className="hover:bg-white/10 px-6 py-2 rounded-full ring-outline/50 ring text-secondary hover:text-primary capitalize"
         >
           <p className="flex items-center gap-2">
-            Resume <Download size={16} strokeWidth={3} />
+            <span className="hidden md:block">Resume</span> <Download size={16} strokeWidth={3} className="hidden md:block" /> <FileUser size={20} className="md:hidden block" />
           </p>
         </Button>
       </nav>
